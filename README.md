@@ -132,8 +132,8 @@ SmartCampus/
 
 ## 7. Group Members
 
-| Name | Roll No. | Modules |
-|---|---|---|
+| Name | Roll No. | 
+|---|---|
 | Asiya Usman | 24i-5127 | 
 | Amna Kanwal | 24i-5154 | 
 | Ayesha Asif | 24i-5108 | 
